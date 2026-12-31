@@ -1,5 +1,6 @@
 
-const API_URL = 'https://fikre-sadat.vercel.app/api';
+// const API_URL = 'https://fikre-sadat.vercel.app/api';
+const API_URL = 'http://localhost:5000/api';
 
 export { API_URL };
 

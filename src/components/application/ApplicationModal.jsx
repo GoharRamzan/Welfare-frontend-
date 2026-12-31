@@ -147,6 +147,18 @@ export default function ApplicationModal({
                                     />
                                 </FormField>
 
+                                <FormField label="Original Welfare Application No.">
+                                    <input
+                                        className={inputClass}
+                                        value={form.welfareApplicationNo || ""}
+                                        onChange={(e) =>
+                                            updateField("welfareApplicationNo", e.target.value)
+                                        }
+                                        placeholder="e.g. App#1 / App#25"
+                                    />
+                                </FormField>
+
+
                                 <FormField label="CNIC Number *">
                                     <input
                                         className={inputClass}

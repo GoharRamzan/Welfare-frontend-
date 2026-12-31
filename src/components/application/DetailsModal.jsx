@@ -27,7 +27,11 @@ export default function DetailsModal({
             : "Not entered";
 
     const details = [
-        ["Application Number", application.applicationNo],
+        ["System Application Number", application.applicationNo],
+        [
+            "Original Welfare Application No.",
+            application.welfareApplicationNo || "Not Entered",
+        ],
         ["Linked Beneficiary ID", application.beneficiaryId || "Not Linked"],
         ["Receiving Date", formatDate(application.receivingDate)],
         ["Applicant Name", application.applicantName],

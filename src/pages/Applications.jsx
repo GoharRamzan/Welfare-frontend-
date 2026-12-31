@@ -459,6 +459,9 @@ export default function Applications() {
                                 <th className="px-4 py-3 text-[10px] font-bold uppercase text-slate-500">
                                     Application / Applicant
                                 </th>
+                                <th className="px-4 py-3 text-[10px] font-bold uppercase text-slate-500">
+                                    Welfare Application
+                                </th>
 
                                 <th className="px-4 py-3 text-[10px] font-bold uppercase text-slate-500">
                                     Case Type
@@ -523,6 +526,12 @@ export default function Applications() {
                                                 </p>
                                             </td>
 
+                                            
+                                            <td className="px-4 py-3">
+                                                <span className="rounded-md bg-blue-50 px-2 py-1 text-xs font-medium text-blue-700">
+                                                    {app.welfareApplicationNo || "none"}
+                                                </span>
+                                            </td>
                                             <td className="px-4 py-3">
                                                 <span className="rounded-md bg-blue-50 px-2 py-1 text-xs font-medium text-blue-700">
                                                     {app.caseType || "—"}

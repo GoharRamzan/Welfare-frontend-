@@ -1,6 +1,7 @@
 
 export const emptyForm = {
     applicationNo: "",
+    welfareApplicationNo: "",
     receivingDate: new Date().toISOString().slice(0, 10),
     applicantName: "",
     guardianName: "",
@@ -34,6 +35,7 @@ export function mapApplication(app) {
         id: app.id,
         beneficiaryId: app.beneficiary_id || null,
         applicationNo: app.application_no || "",
+        welfareApplicationNo: app.welfare_application_no || "",
         receivingDate: formatInputDate(app.receiving_date),
         applicantName: app.applicant_name || "",
         guardianName: app.guardian_name || "",
@@ -54,6 +56,8 @@ export function mapApplication(app) {
 
 export function mapToDatabase(form) {
     return {
+        welfare_application_no:
+            form.welfareApplicationNo?.trim() || null,
         receiving_date: form.receivingDate,
         applicant_name: form.applicantName,
         guardian_name: form.guardianName || null,
